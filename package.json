@@ -1,0 +1,16 @@
+{
+  "name": "collegerag-ai",
+  "version": "1.0.0",
+  "description": "RAG-Based College Chatbot (CollegeRAG_AI) - Full Stack Knowledge Assistant",
+  "scripts": {
+    "dev": "start cmd /k \"cd server && npm run dev\" && start cmd /k \"cd client && npm run dev\"",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "seed": "cd server && npm run seed",
+    "build:client": "cd client && npm run build",
+    "install:all": "cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": ["rag", "ai", "chatbot", "college", "vector-search", "chromadb", "nextjs", "express"],
+  "author": "CollegeRAG_AI Team",
+  "license": "ISC"
+}
